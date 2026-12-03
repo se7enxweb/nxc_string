@@ -16,3 +16,5 @@ There are 2 limitation groups:
 Tutorials
 ---------
 - http://projects.ez.no/nxc_string
+
+**Official status:** Officially Approved for Exponential 6.
